@@ -55,7 +55,7 @@ Here’s the short version of what you need to know. Once you fork and clone the
 3. Install any new project dependencies.
 4. Create a branch for a new feature. (**$ git checkout -b wip-featurenumber-short-feature-name**)
 5. Develop on the new branch.
-6. Frequently, push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch. [Bus factor](https://en.wikipedia.org/wiki/Bus_factor)
+6. Frequently, push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch. See [Bus factor](https://en.wikipedia.org/wiki/Bus_factor)
 7. When you're ready to commit your changes, rebase the sprint branch. (**$ git rebase upstream/sprint-20150901**) This will bring in any changes made by other developers, such as their newly developed feature or hotfixes merged to the sprint branch.
 8. Fix any conflicts from the rebase.
 9. Install any new project dependencies.
