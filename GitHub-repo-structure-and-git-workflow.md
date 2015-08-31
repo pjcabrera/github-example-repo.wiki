@@ -55,7 +55,7 @@ Here’s the short version of what you need to know. Once you fork and clone the
 3. Install any new project dependencies.
 4. Create a branch for a new feature. (**$ git checkout -b wip-featurenumber-short-feature-name**)
 5. Develop on the new branch.
-6. Frequently (once a day minimum), push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch. (Some call this the bus factor - a.k.a. how many people will have to be run over by a bus before work on the wip branch stops. A bus factor <= 1 is very bad. :)
+6. Frequently (once a day minimum), push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch. _(Some call this the bus factor - a.k.a. how many people will have to be run over by a bus before work on the wip branch stops. A bus factor <= 1 is very bad. :)_
 7. When you're ready to commit your changes, rebase the sprint branch. (**$ git rebase upstream/sprint-20150901**) This will bring in any changes made by other developers, such as their newly developed feature or hotfixes merged to the sprint branch.
 8. Fix any conflicts from the rebase.
 9. Install any new project dependencies.
@@ -63,7 +63,10 @@ Here’s the short version of what you need to know. Once you fork and clone the
 11. Fix all failing tests, either by improving the test, or fixing the bug in the new code that caused the bug.
 12. Stash changes (**$ git add new-file changed-file**)
 13. Commit if all unit and integration tests pass. (**$ git commit -m "Commit message"**)
-14. Repeat steps 5 through 13 until you're finished developing your feature.
-14. Rebase the sprint branch one last time. (**$ git rebase upstream/sprint-20150901**)
-15. Create your final feature branch. (**$ git checkout -b feature-featurenumber-short-feature-name**)
-16. Squash your commits on the final feature branch. (**$ git rebase -i upstream/sprint-20150901**) Notice the **-i** after **git rebase**. This lets you squash your commits.
+14. At any time, you can create a pull request on your wip branch to ask for help or advice. In the pull request description or in a comment, cc @github-username anyone you want to take a look, or paste the pull request URL in Slack.
+15. Repeat steps 5 through 13 until you're finished developing your feature.
+16. Rebase the sprint branch one last time. (**$ git rebase upstream/sprint-20150901**)
+17. Create your final feature branch. (**$ git checkout -b feature-featurenumber-short-feature-name**)
+18. Squash your commits on the final feature branch. (**$ git rebase -i HEAD**) Notice the **-i** after **git rebase**. This lets you squash your commits by putting the word squash next to the commits to be squashed.
+19. Push your final feature branch to your fork repo. (**$ git push origin feature-featurenumber-short-feature-name**)
+20. On Github, create a pull request on your final feature branch.
