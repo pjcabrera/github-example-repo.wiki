@@ -43,15 +43,25 @@ Here’s the short version of what you need to know. Once you fork and clone the
 # First steps for creating a working copy of our repository
 
 1. Log in to GitHub, visit the original repository page, and fork the original repository to your account.
-2. Clone your fork onto your computer. (**$ git clone git://github.com/you/reponame.git**)
-3. Set up remote upstream. (**$ git remote add upstream git://github.com/repo-owner/reponame.git**)
+2. Clone your fork onto your computer. (**$ git clone git://github.com/you/github-example-repo.git**)
+3. Set up remote upstream. (**$ git remote add upstream git://github.com/pjcabrera/github-example-repo.git**)
 4. Install any project dependencies.
 5. Run any required database migrations.
 
 # Day to day workflow
 
 1. Fetch from upstream repo. (**$ git fetch upstream**)
-2. Rebase the sprint branch. (**$ git checkout sprint-20150901; git rebase upstream/sprint-20150901**).
+2. Checkout and rebase the sprint branch. (**$ git checkout sprint-20150901; git rebase upstream/sprint-20150901**).
 3. Install any new project dependencies.
 4. Run any required new database migrations.
-5. Create a branch for a new issue (**$ git checkout -b feature-featurenumber-short-feature-name**) and develop on the new branch.
+5. Run any unit and integration tests.
+5. Create a branch for a new issue (**$ git checkout -b feature-featurenumber-short-feature-name**)
+6. Develop on the new branch.
+7. When you're ready to commit your changes, rebase the sprint branch. (**$ git rebase upstream/sprint-20150901**) This will bring in any changes made by other developers, such as their newly developed feature or hotfixes merged to the sprint branch.
+8. Fix any conflicts from the rebase.
+9. Run any required new database migrations.
+10. Run any unit and integration tests.
+11. Fix any failing tests, either by improving the test, or fixing the bug in the code.
+12. Stash changes (**$ git add new-file changed-file**)
+13. Commit if all unit and integration tests pass. (**$ git commit -m "Commit message"**)
+14. Repeat steps 6 through 13 until you're finished developing your feature.
