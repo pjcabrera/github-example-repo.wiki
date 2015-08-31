@@ -29,7 +29,7 @@ Sprint branches will start with the name “sprint” and the date of the start 
 * **wip-featurenumber-short-feature-name** for work-in-progress 
 * **feature-featurenumber-short-feature-name** for the final squashed commit & pull request branch
 
-The wip branch is where feature development happens. Pull requests should be issued from the feature branch against the parent sprint branch.
+The wip branch is where feature development happens. Pull requests should be issued from the final feature branch against the parent sprint branch.
 
 _For the feature number, append the name of the feature tracking system to the feature number. For example, wip-jira100-short-feature-name for issue #100 tracked on JIRA, or wip-pt100-short-feature-name for a feature tracked on Pivotal Tracker, or wip-gh100-short-feature-name for a feature tracked as a GitHub issue. If your feature doesn't have a number (because it was sent in an email or other conversation), you could skip the number and just have the short feature name. But it would be best to track the feature request in a feature request system by copying the email there or writing there a summary of the conversation that started the feature request, then use that feature number for the feature branch._
 
