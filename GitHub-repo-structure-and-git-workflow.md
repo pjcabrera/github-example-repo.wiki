@@ -63,10 +63,10 @@ Here’s the short version of what you need to know. Once you fork and clone the
 11. Fix all failing tests, either by improving the test, or fixing the bug in the new code that caused the bug.
 12. Stash changes (**$ git add new-file changed-file**)
 13. Commit if all unit and integration tests pass. (**$ git commit -m "Commit message"**)
-14. At any time, you can create a pull request on your wip branch to ask for help or advice. In the pull request description or in a comment, cc @github-username anyone you want to take a look, or paste the pull request URL in Slack.
+14. At any time, you can create a pull request on your wip branch to ask for help or advice. In the pull request description or in a comment, cc @github-username anyone you want to take a look, or paste the pull request URL in Slack. Pull requests on your wip branch should not be merged. They're for requesting help or input on work-in-progress. Close wip pull requests once you're done with the wip branch.
 15. Repeat steps 5 through 13 until you're finished developing your feature.
 16. Rebase the sprint branch one last time. (**$ git rebase upstream/sprint-20150901**)
 17. Create your final feature branch. (**$ git checkout -b feature-featurenumber-short-feature-name**)
-18. Squash your commits on the final feature branch. (**$ git rebase -i HEAD**) Notice the **-i** after **git rebase**. This lets you squash your commits by putting the word squash next to the commits to be squashed.
+18. Squash your commits on the final feature branch. (**$ git rebase -i upstream/sprint-20150901**) Notice that this time there is an **-i** after **git rebase**. This lets you squash your commits by putting the word squash next to the commits to be squashed.
 19. Push your final feature branch to your fork repo. (**$ git push origin feature-featurenumber-short-feature-name**)
 20. On Github, create a pull request on your final feature branch.
