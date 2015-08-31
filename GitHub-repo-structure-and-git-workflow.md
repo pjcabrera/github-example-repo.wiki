@@ -26,8 +26,8 @@ Sprint branches will start with the name “sprint” and the date of the start 
 
 ### Each sprint branch will have one or more feature and work-in-progress branches.
 
-**wip-featurenumber-short-feature-name** for work-in-progress 
-**feature-featurenumber-short-feature-name** for the final squashed commit & pull request branch
+* **wip-featurenumber-short-feature-name** for work-in-progress 
+* **feature-featurenumber-short-feature-name** for the final squashed commit & pull request branch
 
 The wip branch is where feature development happens. Pull requests should be issued from the feature branch against the parent sprint branch.
 
