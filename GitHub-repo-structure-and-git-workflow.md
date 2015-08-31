@@ -31,7 +31,9 @@ Sprint branches will start with the name “sprint” and the date of the start 
 
 The wip branch is where feature development happens. Pull requests should be issued from the final feature branch against the parent sprint branch.
 
-_For the feature number, append the name of the feature tracking system to the feature number. For example, wip-jira100-short-feature-name for issue #100 tracked on JIRA, or wip-pt100-short-feature-name for a feature tracked on Pivotal Tracker, or wip-gh100-short-feature-name for a feature tracked as a GitHub issue. If your feature doesn't have a number (because it was sent in an email or other conversation), you could skip the number and just have the short feature name. But it would be best to track the feature request in a feature request system by copying the email there or writing there a summary of the conversation that started the feature request, then use that feature number for the feature branch._
+_For the feature number, append the name of the feature tracking system to the feature number. For example, wip-jira100-short-feature-name for issue #100 tracked on JIRA, or wip-pt100-short-feature-name for a feature tracked on Pivotal Tracker, or wip-gh100-short-feature-name for a feature tracked as a GitHub issue.
+
+If your feature doesn't have a number (because it was sent in an email or other conversation), you could skip the number and just have the short feature name. But it would be best to track the feature request in a feature request system by copying the email there or writing there a summary of the conversation that started the feature request, then use that feature number for the feature branch._
 
 # Quick Dos and Don’ts
 Here’s the short version of what you need to know. Once you fork and clone the original repository code:
@@ -55,7 +57,10 @@ Here’s the short version of what you need to know. Once you fork and clone the
 3. Install any new project dependencies.
 4. Create a branch for a new feature. (**$ git checkout -b wip-featurenumber-short-feature-name**)
 5. Develop on the new branch.
-6. Frequently (once a day minimum), push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch. _(Some call this the bus factor - a.k.a. how many people will have to be run over by a bus before work on the wip branch stops. A bus factor <= 1 is very bad. :)_
+6. Frequently (once a day minimum), push your wip branch commits to your fork repo and to upstream. (**$ git push origin wip-featurenumber-short-feature-name; git push upstream wip-featurenumber-short-feature-name**) This will allow any developer to pull your branch to work on it if you are sick and unable to continue the work on the branch.
+
+_(Some call this the bus factor - a.k.a. how many people will have to be run over by a bus before work on the wip branch stops. A bus factor <= 1 is very bad. :)_
+
 7. When you're ready to commit your changes, rebase the sprint branch. (**$ git rebase upstream/sprint-20150901**) This will bring in any changes made by other developers, such as their newly developed feature or hotfixes merged to the sprint branch.
 8. Fix any conflicts from the rebase.
 9. Install any new project dependencies.
