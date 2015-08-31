@@ -69,4 +69,4 @@ Here’s the short version of what you need to know. Once you fork and clone the
 17. Create your final feature branch. (**$ git checkout -b feature-featurenumber-short-feature-name**)
 18. Squash your commits on the final feature branch. (**$ git rebase -i upstream/sprint-20150901**) Notice that this time there is an **-i** after **git rebase**. This lets you squash your commits by putting the word squash next to the commits to be squashed.
 19. Push your final feature branch to your fork repo. (**$ git push origin feature-featurenumber-short-feature-name**)
-20. On Github, create a pull request on your final feature branch.
+20. On your Github fork repo, create a pull request. Github will see that your final feature branch is made against a forked repo and will create the pull request on the upstream repo. Developers on the upstream repo will then merge your pull request to the sprint branch.
