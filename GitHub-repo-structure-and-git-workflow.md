@@ -43,7 +43,7 @@ Here’s the short version of what you need to know. Once you fork and clone the
 
 # First steps for creating a working copy of our repository
 
-1. Log in to GitHub, visit the original repository page, and clone your fork onto your computer. (**$ git clone git://github.com/pjcabrera/github-example-repo.git**)
+1. Log in to GitHub, visit the original repository page, and clone it onto your computer. (**$ git clone git://github.com/pjcabrera/github-example-repo.git**)
 2. Checkout the develop branch (**$ git checkout -b develop origin/develop**)
 3. Install any project dependencies.
 
@@ -65,4 +65,4 @@ Here’s the short version of what you need to know. Once you fork and clone the
 16. Repeat steps 5 through 13 until you're finished developing your feature.
 17. Make a comment on your pull request to inform that your work is ready to be reviewed and merged to the develop branch. Other developers will review, and the team lead will merge your changes to the develop branch.
 
-For further reading, Atlassian has [a write up about a similar workflow called the Gitflow workflow.](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) The page also has documentation for simpler workflows.
+For further reading, Atlassian has [a write up about a similar workflow called the Gitflow workflow.](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) The Atlassian [Git tutorial](https://www.atlassian.com/git/tutorials/) also provides a good overview of different use cases and workflows.
